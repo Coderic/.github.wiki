@@ -54,7 +54,7 @@ Sabemos que hay muchas empresas competidoras en el mercado, pero nos diferenciam
 ### 5. **Coderic Organization**
 **Coderic Organization** es nuestra **comunidad de desarrollo**, donde buscamos fortalecer la conexión entre los profesionales del sector, las empresas y los proyectos de innovación. A través de esta área, ofrecemos recursos para **freelancers** y **emprendedores**, ayudándoles a obtener acceso a herramientas que les permitan generar soluciones innovadoras.
 
-En **Coderic Org**, proporcionamos:
+En **Coderic Organization**, proporcionamos:
 
 - **Espacios de coworking** y una plataforma de **freelancing** para que los desarrolladores y emprendedores puedan colaborar y ofrecer servicios a empresas que necesitan soluciones tecnológicas.
 - **Crowdfunding** para el financiamiento de proyectos tecnológicos que busquen transformar sus ideas en productos reales.

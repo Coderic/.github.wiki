@@ -1,2 +1,0 @@
-* Pagos
-* Facturación electronica
